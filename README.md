@@ -175,12 +175,3 @@ python3 -m unittest tests/test_pipeline.py
 python3 -m unittest discover tests
 ```
 
-## 🔮 Future Improvements (Roadmap)
-
-To take this from a robust POC to a scalable production system:
-
-1.  **Airflow / Dagster Orchestration**: Replace `run_daily.sh` with a proper DAG scheduler for dependency management and monitoring.
-2.  **AsyncIO**: Use `aiohttp` in `extractor.py` for concurrent fetching of multiple indicators (currently sequential).
-3.  **Data Lake Integration**: Write raw JSON to S3/GCS before transformation (ELT pattern) for auditability.
-4.  **Schema Migrations**: Use **Alembic** for managing database schema changes versioning.
-5.  **Observability**: Integrate Prometheus metrics for record counts and latency tracking.
